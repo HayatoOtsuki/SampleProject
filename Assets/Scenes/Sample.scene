@@ -1,0 +1,72 @@
+{
+  "hyzorFormat": 11,
+  "name": "Sample",
+  "entities": [
+    {
+      "index": 0,
+      "version": 1,
+      "components": {
+        "NameComponent": {
+          "name": "Main Camera",
+          "tag": "Untagged",
+          "layer": 0,
+          "type": -1,
+          "active": true,
+          "locked": false,
+          "favorite": false
+        },
+        "TransformComponent": {
+          "position": [0, 1, -10],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1],
+          "parentIdx": -1,
+          "parentVer": 0,
+          "siblingIndex": -1
+        },
+        "CameraComponent": {
+          "projectionType": 0,
+          "fovYDeg": 60,
+          "aspect": 1.7777778,
+          "orthoWidth": 16,
+          "orthoHeight": 9,
+          "nearZ": 0.3,
+          "farZ": 0,
+          "depth": 0,
+          "isActive": true
+        }
+      }
+    },
+    {
+      "index": 1,
+      "version": 1,
+      "components": {
+        "NameComponent": {
+          "name": "Directional Light",
+          "tag": "Untagged",
+          "layer": 0,
+          "type": -1,
+          "active": true,
+          "locked": false,
+          "favorite": false
+        },
+        "TransformComponent": {
+          "position": [0, 3, 0],
+          "rotation": [0.4082179, -0.23456971, 0.10938165, 0.87542605],
+          "scale": [1, 1, 1],
+          "parentIdx": -1,
+          "parentVer": 0,
+          "siblingIndex": -1
+        },
+        "LightComponent": {
+          "type": 0,
+          "enabled": true,
+          "color": [1, 0.957, 0.839],
+          "intensity": 100000,
+          "ambient": [0.2, 0.2, 0.2, 1],
+          "range": 10,
+          "spotAngleDeg": 30
+        }
+      }
+    }
+  ]
+}
