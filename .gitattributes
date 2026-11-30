@@ -1,0 +1,10 @@
+# Engine assets are never merged line by line: pick one side (Hyzor editor or git checkout --ours/--theirs).
+*.scene -merge
+*.prefab -merge
+*.mat -merge
+*.anim -merge
+*.animctrl -merge
+*.effect -merge
+*.postprofile -merge
+*.terrain -merge
+*.navmesh -merge
