@@ -1,6 +1,7 @@
 {
-  "editorVersion": "0.9.6",
+  "editorVersion": "0.9.4",
   "scenes": [
+    "Assets/Scenes/Sample.scene"
   ],
   "layers": [
     "Default",
@@ -45,10 +46,10 @@
   ],
   "windowWidth": 1280,
   "windowHeight": 720,
-  "windowTitle": "Hyzor Game",
+  "windowTitle": "Sample Game",
   "fullscreen": false,
-  "renderingPath": "ForwardPlus",
-  "antiAliasing": "FXAA",
+  "renderingPath": "DeferredPlus",
+  "antiAliasing": "TAA",
   "specularAaVariance": 0.15,
   "specularAaThreshold": 0.25,
   "targetFps": 60,
