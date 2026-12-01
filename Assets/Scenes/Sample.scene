@@ -67,6 +67,72 @@
           "spotAngleDeg": 30
         }
       }
+    },
+    {
+      "index": 2,
+      "version": 1,
+      "components": {
+        "NameComponent": {
+          "name": "Cube",
+          "tag": "Untagged",
+          "layer": 0,
+          "type": 0,
+          "active": true,
+          "locked": false,
+          "favorite": false
+        },
+        "TransformComponent": {
+          "position": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1],
+          "parentIdx": -1,
+          "parentVer": 0,
+          "siblingIndex": -1
+        },
+        "MeshRendererComponent": {
+          "visible": true,
+          "mesh": {
+            "guid": "11a20000000000000000000000000001"
+          },
+          "subMeshMaterials": [
+            {
+              "Ambient": [0.2, 0.2, 0.2, 1],
+              "Diffuse": [0.8, 0.8, 0.8, 1],
+              "Specular": [0, 0, 0, 1],
+              "Emission": [0, 0, 0, 1],
+              "Shininess": 10,
+              "TextureEnable": 0
+            }
+          ],
+          "subMeshTextureSlots": [
+            {
+              "Albedo": {
+                "guid": ""
+              },
+              "Normal": {
+                "guid": ""
+              },
+              "Metallic": {
+                "guid": ""
+              },
+              "Roughness": {
+                "guid": ""
+              },
+              "Emission": {
+                "guid": ""
+              },
+              "AO": {
+                "guid": ""
+              }
+            }
+          ],
+          "subMeshMaterialAssets": [
+            {
+              "guid": "ea71a5461e9b4add85b14245aa2fa7a0"
+            }
+          ]
+        }
+      }
     }
   ]
 }

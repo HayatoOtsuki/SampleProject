@@ -1,0 +1,39 @@
+{
+  "hyzorFormat": 3,
+  "name": "Sample",
+  "Ambient": [1, 1, 1, 1],
+  "Diffuse": [1, 0, 0, 1],
+  "Specular": [0, 0, 0, 1],
+  "Emission": [0, 0, 0, 1],
+  "Shininess": 10,
+  "shaderPath": "Engine/Shaders/Lit.hyshader",
+  "surfaceType": "Opaque",
+  "blendMode": "Alpha",
+  "queueOverride": 0,
+  "textureSlots": {
+    "Albedo": {
+      "guid": ""
+    },
+    "Normal": {
+      "guid": ""
+    },
+    "Metallic": {
+      "guid": ""
+    },
+    "Roughness": {
+      "guid": ""
+    },
+    "Emission": {
+      "guid": ""
+    },
+    "AO": {
+      "guid": ""
+    }
+  },
+  "shaderProps": {
+    "metallic": [0, 0, 0, 0],
+    "roughness": [0.5, 0, 0, 0]
+  },
+  "shaderTextures": {
+  }
+}

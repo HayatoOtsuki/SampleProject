@@ -1,5 +1,5 @@
 {
-  "editorVersion": "0.9.4",
+  "editorVersion": "0.9.6",
   "scenes": [
     "Assets/Scenes/Sample.scene"
   ],
@@ -56,6 +56,7 @@
   "buildOutputDir": "",
   "buildIconPath": "",
   "buildExeName": "",
+  "gameVersion": "0.1.0",
   "uiRefWidth": 1920,
   "uiRefHeight": 1080,
   "showEngineSplash": true
